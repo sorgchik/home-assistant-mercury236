@@ -1,0 +1,10 @@
+{
+  "domain": "mercury236",
+  "name": "Mercury 236",
+  "version": "1.0.0",
+  "documentation": "https://github.com/",
+  "requirements": [],
+  "codeowners": [],
+  "config_flow": true,
+  "iot_class": "local_polling"
+}
