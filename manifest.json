@@ -2,9 +2,10 @@
   "domain": "mercury236",
   "name": "Mercury 236",
   "version": "1.0.0",
-  "documentation": "https://github.com/",
+  "documentation": "https://github.com/sorgchik/home-assistant-mercury236/blob/main/docs/index.md",
   "requirements": [],
-  "codeowners": [],
+  "codeowners": ["@sorgchik"],
   "config_flow": true,
-  "iot_class": "local_polling"
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/sorgchik/home-assistant-mercury236/issues"
 }

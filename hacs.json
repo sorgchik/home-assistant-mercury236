@@ -1,0 +1,9 @@
+{
+  "name": "Mercury 236",
+  "description": "Интеграция для счетчиков Энергомера Mercury 236 в Home Assistant",
+  "homeassistant": "2023.12.0",
+  "codeowners": ["@sorgchik"],
+  "documentation": "https://github.com/sorgchik/home-assistant-mercury236/blob/main/docs/index.md",
+  "integration_type": "hub",
+  "iot_class": "local_polling"
+}
