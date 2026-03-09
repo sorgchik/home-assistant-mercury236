@@ -5,5 +5,6 @@
   "codeowners": ["@sorgchik"],
   "documentation": "https://github.com/sorgchik/home-assistant-mercury236/blob/main/docs/index.md",
   "integration_type": "hub",
-  "iot_class": "local_polling"
+  "iot_class": "local_polling",
+  "content_in_root": true
 }
